@@ -1,0 +1,25 @@
+{
+  "name": "shma-documentation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Documentation de la Self-Hosted Modular Architecture",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1",
+    "start": "vitepress dev docs --host 127.0.0.1",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1",
+    "serve": "vitepress preview docs --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3",
+    "vitepress": "2.0.0-alpha.17",
+    "vue": "^3.5.31",
+    "vue-tsc": "^2.2.12"
+  }
+}
