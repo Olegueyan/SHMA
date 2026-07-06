@@ -1,0 +1,437 @@
+:root {
+  --vp-layout-max-width: 1540px;
+  --vp-c-brand-1: #c2410c;
+  --vp-c-brand-2: #e8590c;
+  --vp-c-brand-3: #ff6a00;
+  --vp-c-brand-soft: rgba(255, 106, 0, 0.14);
+  --vp-button-brand-border: #c2410c;
+  --vp-button-brand-bg: #c2410c;
+  --vp-button-brand-hover-border: #9a3412;
+  --vp-button-brand-hover-bg: #9a3412;
+  --vp-button-brand-active-border: #7c2d12;
+  --vp-button-brand-active-bg: #7c2d12;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #9a3412 10%, #ff6a00 78%);
+  --shma-orange: #ff6a00;
+  --shma-orange-ink: #9a3412;
+  --shma-orange-soft: #fff2e8;
+  --shma-blue: #2563eb;
+  --shma-blue-soft: #eff6ff;
+  --shma-cold: #eef2f6;
+  --shma-panel: #ffffff;
+  --shma-line: #d7dde5;
+  --shma-muted: #5f6670;
+  --shma-danger: #b91c1c;
+  --shma-danger-soft: #fff1f3;
+  --shma-note: #7a5b00;
+  --shma-note-soft: #fffdf7;
+  --shma-note-line: #d9c78f;
+}
+
+.VPDoc .content-container {
+  max-width: 860px !important;
+}
+
+.dark {
+  --vp-c-brand-1: #fb923c;
+  --vp-c-brand-2: #fdba74;
+  --vp-c-brand-3: #ff6a00;
+  --vp-c-brand-soft: rgba(251, 146, 60, 0.16);
+  --shma-orange-ink: #fdba74;
+  --shma-orange-soft: #33180b;
+  --shma-blue: #93c5fd;
+  --shma-blue-soft: #102444;
+  --shma-cold: #161d28;
+  --shma-panel: #202938;
+  --shma-line: #3b4657;
+  --shma-muted: #aab4c3;
+  --shma-danger: #fca5a5;
+  --shma-danger-soft: #37151d;
+  --shma-note: #f1d878;
+  --shma-note-soft: #292516;
+  --shma-note-line: #6f612c;
+}
+
+.VPNavBarTitle .title {
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.VPNavBarTitle .logo {
+  width: 30px;
+  height: 30px;
+}
+
+.vp-doc h1 {
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--shma-orange);
+}
+
+.vp-doc p,
+.vp-doc li {
+  text-wrap: pretty;
+}
+
+.vp-doc .table-caption {
+  margin: 1.4rem 0 0.45rem;
+  color: var(--vp-c-text-1);
+  font-size: 0.82rem;
+  font-weight: 750;
+  letter-spacing: 0.025em;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  table-layout: auto;
+}
+
+.vp-doc .table-caption + table {
+  margin-top: 0;
+}
+
+.vp-doc th,
+.vp-doc td {
+  min-width: 0;
+  vertical-align: top;
+}
+
+.vp-doc .has-code-title .code-title {
+  min-height: 2.4rem;
+  padding: 0.56rem 3.5rem 0.52rem 1rem;
+  border-bottom: 1px solid var(--shma-line);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.76rem;
+  font-weight: 650;
+  line-height: 1.3rem;
+  overflow-wrap: anywhere;
+}
+
+.vp-doc .has-code-title > span.lang {
+  display: none;
+}
+
+.vp-doc .has-code-title > button.copy {
+  top: 0.4rem;
+}
+
+.vp-doc .has-code-title pre {
+  margin-top: 0;
+}
+
+.custom-block {
+  border-radius: 6px;
+  border-width: 1px;
+  border-left-width: 4px;
+}
+
+.custom-block.info,
+.custom-block.tip {
+  border-color: var(--shma-note-line);
+  border-left-color: var(--shma-note);
+  background: var(--shma-note-soft);
+  color: var(--vp-c-text-1);
+}
+
+.custom-block.info .custom-block-title,
+.custom-block.tip .custom-block-title {
+  color: var(--shma-note);
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.custom-block.danger {
+  border-color: color-mix(in srgb, var(--shma-danger) 32%, transparent);
+  border-left-color: var(--shma-danger);
+  background: var(--shma-danger-soft);
+  color: var(--vp-c-text-1);
+}
+
+.custom-block.danger .custom-block-title {
+  color: var(--shma-danger);
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.scope-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.55rem;
+  margin-right: 0.22rem;
+  padding: 0.08rem 0.46rem;
+  border: 1px solid;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 750;
+  line-height: 1;
+  vertical-align: 0.08rem;
+}
+
+.scope-badge--public,
+.scope-badge--optional {
+  border-color: color-mix(in srgb, var(--shma-orange) 42%, var(--shma-line));
+  background: var(--shma-orange-soft);
+  color: var(--shma-orange-ink);
+}
+
+.scope-badge--private {
+  border-color: color-mix(in srgb, var(--shma-blue) 38%, var(--shma-line));
+  background: var(--shma-blue-soft);
+  color: var(--shma-blue);
+}
+
+.home-stack {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  max-width: 1152px;
+  margin: 1rem auto 4rem;
+  padding: 0 24px;
+}
+
+.home-stack span {
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--shma-line);
+  border-radius: 999px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-size: 0.8rem;
+  font-weight: 650;
+  line-height: 1;
+}
+
+.VPHero .image-bg {
+  background: radial-gradient(circle, rgba(255, 106, 0, 0.2), transparent 68%);
+  filter: blur(28px);
+}
+
+.VPHero .image-src {
+  width: 210px;
+  height: 210px;
+  border-radius: 25%;
+}
+
+html:not(.dark) .VPHero .image-src {
+  filter:
+    drop-shadow(0 16px 24px rgba(15, 23, 42, 0.16))
+    drop-shadow(0 0 1px rgba(15, 23, 42, 0.32));
+}
+
+.dark .VPHero .image-src {
+  filter:
+    drop-shadow(0 18px 28px rgba(0, 0, 0, 0.42))
+    drop-shadow(0 0 8px rgba(255, 106, 0, 0.14));
+}
+
+.shma-diagram {
+  width: 100%;
+  margin: 1.5rem 0 2rem;
+}
+
+.diagram-surface {
+  width: 100%;
+  padding: clamp(0.75rem, 2.5vw, 1.2rem);
+  overflow: hidden;
+  border: 1px solid var(--shma-line);
+  border-radius: 8px;
+  background: var(--shma-cold);
+}
+
+.architecture-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.diagram-node {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0.72rem 0.82rem;
+  border: 1px solid var(--shma-line);
+  border-left-width: 3px;
+  border-radius: 5px;
+  background: var(--shma-panel);
+  color: var(--vp-c-text-1);
+  text-align: center;
+  box-shadow: 0 1px 1px rgba(15, 23, 42, 0.03);
+}
+
+.diagram-node--accent {
+  border-left-color: var(--shma-orange);
+}
+
+.diagram-node--private {
+  border-left-color: var(--shma-blue);
+}
+
+.diagram-node strong {
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.diagram-node span {
+  margin-top: 0.18rem;
+  color: var(--shma-muted);
+  font-size: 0.76rem;
+  line-height: 1.35;
+}
+
+.diagram-arrow {
+  height: 1.65rem;
+  color: var(--shma-orange);
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.65rem;
+  text-align: center;
+}
+
+.diagram-arrow--private {
+  color: var(--shma-blue);
+}
+
+.diagram-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.pattern-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.diagram-entry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.diagram-path {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.diagram-route {
+  display: flex;
+  min-height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.38rem;
+  color: var(--shma-muted);
+  font-size: 0.72rem;
+  text-align: center;
+}
+
+.diagram-route b {
+  color: var(--shma-orange);
+  font-size: 1.05rem;
+}
+
+.diagram-route--private b {
+  color: var(--shma-blue);
+}
+
+.diagram-lane {
+  padding: 0.72rem;
+  border: 1px solid var(--shma-line);
+  border-radius: 6px;
+  background: var(--shma-panel);
+}
+
+.diagram-lane > header {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.62rem;
+}
+
+.diagram-lane > header strong {
+  font-size: 0.92rem;
+}
+
+.diagram-lane > header span {
+  margin-top: 0.14rem;
+  color: var(--shma-muted);
+  font-size: 0.74rem;
+}
+
+.diagram-lane-body {
+  padding: 0.62rem;
+  border: 1px solid var(--shma-line);
+  border-radius: 5px;
+  background: var(--shma-cold);
+}
+
+.diagram-internal-route {
+  margin: 0.55rem 0 0;
+  color: var(--shma-muted);
+  font-size: 0.74rem;
+  text-align: center;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+@media (max-width: 640px) {
+  .vp-doc table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .diagram-entry-grid,
+  .diagram-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .diagram-service-grid {
+    gap: 0.5rem;
+  }
+
+  .architecture-flow > .diagram-service-grid .diagram-node + .diagram-node {
+    margin-top: 0;
+  }
+
+  .diagram-entry-grid {
+    gap: 1rem;
+  }
+
+  .diagram-route {
+    min-height: 2rem;
+  }
+
+  .diagram-node {
+    padding: 0.62rem 0.7rem;
+  }
+
+  .VPHero .image-src {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

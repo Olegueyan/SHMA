@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">SHMA</title><desc id="desc">Self-Hosted Modular Architecture</desc>
+  <rect width="1200" height="630" fill="#0f172a"/><path d="M0 0h1200v8H0z" fill="#ff6a00"/>
+  <g opacity=".08" stroke="#94a3b8"><path d="M0 90h1200M0 180h1200M0 270h1200M0 360h1200M0 450h1200M0 540h1200M120 0v630M240 0v630M360 0v630M480 0v630M600 0v630M720 0v630M840 0v630M960 0v630M1080 0v630"/></g>
+  <rect x="90" y="92" width="116" height="40" rx="20" fill="#7c2d12"/>
+  <text x="148" y="118" fill="#fdba74" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">RUNBOOK</text>
+  <text x="90" y="270" fill="#fff" font-family="Arial, sans-serif" font-size="112" font-weight="800">SHMA</text>
+  <text x="94" y="336" fill="#ff6a00" font-family="Arial, sans-serif" font-size="38" font-weight="700">Self-Hosted Modular Architecture</text>
+  <text x="94" y="408" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="28">Debian 13 · Proxmox VE · LXC · Caddy · Tailscale</text>
+  <g transform="translate(920 230)"><rect width="190" height="190" rx="42" fill="#1e293b"/><path d="M48 58h94M48 95h94M48 132h58" fill="none" stroke="#ff6a00" stroke-width="14" stroke-linecap="round"/><circle cx="143" cy="132" r="12" fill="#22c55e"/></g>
+</svg>
